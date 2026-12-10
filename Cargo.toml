@@ -7,6 +7,7 @@ keywords = ["libhydrogen", "cryptography", "encryption", "signatures", "key-exch
 license = "ISC"
 repository = "https://github.com/jedisct1/rust-libhydrogen"
 edition = "2018"
+include = ["/src/**/*.rs", "/README.md"]
 
 [dependencies]
 anyhow = "1.0"
